@@ -4,7 +4,7 @@
     <string name="senha">Senha</string>
     <string name="login">Login</string>
     <string name="cadastro">Cadastro</string>
-    <string name="saudacao">Olá, Nome e Sobrenome</string>
+    <string name="saudacao">Olá, Nome e Sobrenome!</string>
     <string name="pergunta">O que vamos aprender hoje?</string>
     <string name="cursos_populares">Cursos populares</string>
     <string name="ver_todos">Ver todos</string>
@@ -13,4 +13,6 @@
     <string name="programacao">Programação</string>
     <string name="design">Design</string>
     <string name="explorar">Explorar</string>
+    <string name="desenvolvimento">Desenvolvimento</string>
+    <string name="android_icone">Android icone</string>
 </resources>

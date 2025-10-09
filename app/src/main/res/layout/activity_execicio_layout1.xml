@@ -1,127 +1,130 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:layout_margin="16dp"
     tools:context=".ExecicioActivityLayout1">
 
     <TextView
-        android:id="@+id/textview_saudacao"
-        android:layout_width="match_parent"
+        android:id="@+id/textview_name"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
         android:text="@string/saudacao" />
 
     <TextView
-        android:id="@+id/textview_pergunta"
-        android:layout_width="match_parent"
+        android:id="@+id/textview_learn"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_below="@id/textview_saudacao"
-        android:layout_marginStart="16dp"
+        android:layout_below="@id/textview_name"
         android:layout_marginTop="16dp"
         android:text="@string/pergunta"
-        android:textSize="20sp"
+        android:textSize="22sp"
         android:textStyle="bold" />
 
+    <View
+        android:id="@+id/view_center"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_centerHorizontal="true" />
+
     <ImageView
-        android:id="@+id/imageview_programacao"
-        android:layout_width="150dp"
-        android:layout_height="150dp"
-        android:layout_below="@id/textview_pergunta"
+        android:id="@+id/imageview_development"
+        android:layout_width="128dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/textview_learn"
         android:layout_alignParentStart="true"
-        android:layout_marginStart="40dp"
-        android:layout_marginTop="8dp"
-        android:contentDescription="@string/programacao"
-        android:scaleType="fitCenter"
+        android:layout_marginTop="32dp"
+        android:layout_toStartOf="@id/view_center"
+        android:contentDescription="@string/desenvolvimento"
         android:src="@drawable/image_development" />
 
     <ImageView
         android:id="@+id/imageview_design"
-        android:layout_width="150dp"
-        android:layout_height="150dp"
-        android:layout_below="@id/textview_pergunta"
+        android:layout_width="128dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/textview_learn"
         android:layout_alignParentEnd="true"
-        android:layout_marginTop="8dp"
-        android:layout_marginEnd="40dp"
+        android:layout_marginTop="32dp"
+        android:layout_toEndOf="@id/view_center"
         android:contentDescription="@string/design"
-        android:scaleType="fitCenter"
         android:src="@drawable/image_design" />
 
     <ImageView
         android:id="@+id/imageview_ai"
-        android:layout_width="150dp"
-        android:layout_height="150dp"
-        android:layout_below="@id/imageview_programacao"
+        android:layout_width="128dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/imageview_development"
         android:layout_alignParentStart="true"
-        android:layout_marginStart="40dp"
-        android:layout_marginTop="8dp"
+        android:layout_marginTop="32dp"
+        android:layout_toStartOf="@id/view_center"
         android:contentDescription="@string/inteligencia_artificial"
-        android:scaleType="fitCenter"
         android:src="@drawable/image_ai" />
 
     <ImageView
-        android:id="@+id/imageview_explorar"
-        android:layout_width="150dp"
-        android:layout_height="150dp"
-        android:layout_below="@id/imageview_programacao"
+        android:id="@+id/imageview_explore"
+        android:layout_width="128dp"
+        android:layout_height="160dp"
+        android:layout_below="@id/imageview_design"
         android:layout_alignParentEnd="true"
-        android:layout_marginTop="8dp"
-        android:layout_marginEnd="40dp"
+        android:layout_marginTop="32dp"
+        android:layout_toEndOf="@id/view_center"
         android:contentDescription="@string/explorar"
-        android:scaleType="fitCenter"
         android:src="@drawable/image_explore" />
 
     <TextView
-        android:id="@+id/textview_visualizar"
+        android:id="@+id/textview_popular_courses"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_below="@id/imageview_ai"
-        android:layout_marginStart="16dp"
+        android:layout_alignParentStart="true"
         android:layout_marginTop="32dp"
         android:text="@string/cursos_populares" />
 
+
     <TextView
-        android:id="@+id/textview_cursos"
+        android:id="@+id/textview_see_all"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_below="@id/imageview_ai"
+        android:layout_below="@id/imageview_explore"
         android:layout_alignParentEnd="true"
         android:layout_marginTop="32dp"
-        android:layout_marginEnd="16dp"
         android:text="@string/ver_todos"
         android:textStyle="bold" />
 
 
-    <RelativeLayout
-        android:id="@+id/layout_fundo"
+    <View
+        android:id="@+id/view_background"
         android:layout_width="match_parent"
-        android:layout_height="150dp"
-        android:layout_below="@+id/textview_cursos"
-        android:layout_marginStart="16dp"
+        android:layout_height="64dp"
+        android:layout_below="@+id/textview_popular_courses"
         android:layout_marginTop="8dp"
-        android:layout_marginEnd="16dp">
-
-        <ImageView
-            android:id="@+id/imageview_fundo"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:contentDescription="@string/inteligencia_artificial"
-            android:scaleType="centerCrop"
-            android:src="@drawable/image_background" />
-
-        <TextView
-            android:id="@+id/textview_desenvolvimento_android"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_centerInParent="true"
-            android:padding="4dp"
-            android:text="@string/desenvolvimento_android"
-            android:textColor="@android:color/black"
-            android:textSize="18sp"
-            android:textStyle="bold" />
-    </RelativeLayout>
+        android:background="@drawable/image_background" />
 
 
+    <TextView
+        android:id="@+id/textview_android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignTop="@+id/view_background"
+        android:layout_alignBottom="@+id/view_background"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="16dp"
+        android:gravity="center_vertical"
+        android:text="@string/desenvolvimento_android"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/imageview_android"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_alignTop="@+id/view_background"
+        android:layout_alignBottom="@+id/view_background"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="@string/android_icone"
+        android:src="@drawable/ic_android"
+        app:tint="@color/white" />
 </RelativeLayout>
