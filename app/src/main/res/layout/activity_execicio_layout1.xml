@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
-    android:background="@drawable/gradient"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:layout_margin="16dp"
+    android:background="@drawable/gradient"
     tools:context=".ExecicioActivityLayout1">
 
     <TextView
         android:id="@+id/textview_name"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/saudacao" />
+        android:text="@string/saudacao"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
 
     <TextView
         android:id="@+id/textview_learn"
@@ -23,13 +26,9 @@
         android:layout_marginTop="16dp"
         android:text="@string/pergunta"
         android:textSize="22sp"
-        android:textStyle="bold" />
-
-    <View
-        android:id="@+id/view_center"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        android:layout_centerHorizontal="true" />
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textview_name" />
 
     <ImageView
         android:id="@+id/imageview_development"
@@ -38,9 +37,11 @@
         android:layout_below="@id/textview_learn"
         android:layout_alignParentStart="true"
         android:layout_marginTop="32dp"
-        android:layout_toStartOf="@id/view_center"
         android:contentDescription="@string/desenvolvimento"
-        android:src="@drawable/image_development" />
+        android:src="@drawable/image_development"
+        app:layout_constraintEnd_toStartOf="@id/imageview_design"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textview_learn" />
 
     <ImageView
         android:id="@+id/imageview_design"
@@ -49,9 +50,11 @@
         android:layout_below="@id/textview_learn"
         android:layout_alignParentEnd="true"
         android:layout_marginTop="32dp"
-        android:layout_toEndOf="@id/view_center"
         android:contentDescription="@string/design"
-        android:src="@drawable/image_design" />
+        android:src="@drawable/image_design"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/imageview_development"
+        app:layout_constraintTop_toBottomOf="@id/textview_learn" />
 
     <ImageView
         android:id="@+id/imageview_ai"
@@ -60,9 +63,11 @@
         android:layout_below="@id/imageview_development"
         android:layout_alignParentStart="true"
         android:layout_marginTop="32dp"
-        android:layout_toStartOf="@id/view_center"
         android:contentDescription="@string/inteligencia_artificial"
-        android:src="@drawable/image_ai" />
+        android:src="@drawable/image_ai"
+        app:layout_constraintEnd_toStartOf="@id/imageview_explore"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageview_development" />
 
     <ImageView
         android:id="@+id/imageview_explore"
@@ -71,9 +76,11 @@
         android:layout_below="@id/imageview_design"
         android:layout_alignParentEnd="true"
         android:layout_marginTop="32dp"
-        android:layout_toEndOf="@id/view_center"
         android:contentDescription="@string/explorar"
-        android:src="@drawable/image_explore" />
+        android:src="@drawable/image_explore"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/imageview_ai"
+        app:layout_constraintTop_toBottomOf="@id/imageview_development" />
 
     <TextView
         android:id="@+id/textview_popular_courses"
@@ -82,8 +89,9 @@
         android:layout_below="@id/imageview_ai"
         android:layout_alignParentStart="true"
         android:layout_marginTop="32dp"
-        android:text="@string/cursos_populares" />
-
+        android:text="@string/cursos_populares"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageview_ai" />
 
     <TextView
         android:id="@+id/textview_see_all"
@@ -93,8 +101,9 @@
         android:layout_alignParentEnd="true"
         android:layout_marginTop="32dp"
         android:text="@string/ver_todos"
-        android:textStyle="bold" />
-
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageview_ai" />
 
     <View
         android:id="@+id/view_background"
@@ -102,20 +111,24 @@
         android:layout_height="64dp"
         android:layout_below="@+id/textview_popular_courses"
         android:layout_marginTop="8dp"
-        android:background="@drawable/image_background" />
-
+        android:background="@drawable/image_background"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textview_popular_courses" />
 
     <TextView
-        android:id="@+id/textview_android"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_alignTop="@+id/view_background"
-        android:layout_alignBottom="@+id/view_background"
-        android:layout_alignParentStart="true"
+        android:id="@+id/textview_android_development"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
-        android:gravity="center_vertical"
         android:text="@string/desenvolvimento_android"
-        android:textStyle="bold" />
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/view_background"
+        app:layout_constraintStart_toStartOf="@id/view_background"
+        app:layout_constraintTop_toTopOf="@id/view_background"
+
+        />
 
     <ImageView
         android:id="@+id/imageview_android"
@@ -124,8 +137,12 @@
         android:layout_alignTop="@+id/view_background"
         android:layout_alignBottom="@+id/view_background"
         android:layout_alignParentEnd="true"
-        android:layout_marginEnd="16dp"
+        android:layout_marginEnd="24dp"
         android:contentDescription="@string/android_icone"
         android:src="@drawable/ic_android"
+        app:layout_constraintBottom_toBottomOf="@id/view_background"
+        app:layout_constraintEnd_toEndOf="@id/view_background"
+        app:layout_constraintTop_toTopOf="@id/view_background"
         app:tint="@color/white" />
-</RelativeLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
